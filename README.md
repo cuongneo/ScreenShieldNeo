@@ -33,4 +33,4 @@
 This public repository hosts the static website, privacy policy, documentation, and official signed Free release downloads (`ScreenShield-Neo-v1.0.0-Store.zip`).
 
 ## Checksum (`v1.0.0`)
-- `ScreenShield-Neo-v1.0.0-Store.zip` SHA-256: `aa1036047df210d816eb876e31de263e94a1726c25f4ccae94cd67cf149900d5`
+- `ScreenShield-Neo-v1.0.0-Store.zip` SHA-256: `90ecda0ea84cd2611687ff179273c03644e2b210497931cf7cb632b3eab8f1f5`

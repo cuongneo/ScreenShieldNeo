@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ScreenShield Neo</title>
+  <meta name="description" content="Zero Data Collection Privacy Policy for ScreenShield Neo (Chrome &amp; Microsoft Edge MV3 Extension)." />
+  <link rel="canonical" href="https://screenshield.cuongthethoi.com/privacy.html" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="favicon.svg" alt="ScreenShield Neo Logo" />
+        <span>ScreenShield Neo</span>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-secondary btn-sm">← Back to Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="prose">
+      <h1>Privacy Policy</h1>
+      <p><strong>Effective Date:</strong> December 27, 2026 &nbsp;·&nbsp; <strong>Extension Version:</strong> 1.0.0</p>
+
+      <h2>1. Zero Data Collection Guarantee</h2>
+      <p>
+        <strong>ScreenShield Neo</strong> collects, stores externally, transmits, or sells <strong>ZERO</strong> user data.
+        The extension runs 100% offline inside your local browser (Google Chrome or Microsoft Edge) with zero backend servers,
+        zero analytics SDKs, zero tracking pixels, and zero remote API calls.
+      </p>
+
+      <h2>2. Single Purpose Disclosure</h2>
+      <p>
+        ScreenShield Neo has a single purpose: visually blurring sensitive text and user-selected DOM elements on webpages
+        to prevent accidental exposure during screen sharing, live calls (Zoom, Google Meet, Microsoft Teams), and video recording (OBS, Loom).
+      </p>
+
+      <h2>3. Browser Permissions Explained</h2>
+      <ul>
+        <li><code>storage</code> — Saves your local preferences (blur intensity, panic blur toggle, detector switches, per-domain settings, and optional offline license key) strictly inside <code>chrome.storage.local</code> on your device. Nothing leaves your browser.</li>
+        <li><code>activeTab</code> — Lets the toolbar popup display the current tab hostname when you click the extension icon so per-domain settings can be toggled accurately.</li>
+        <li><code>scripting</code> — Allows keyboard shortcuts (<code>Alt+Shift+B</code>, <code>Alt+Shift+X</code>) and the popup to attach safely to tabs that were already open before you installed the extension.</li>
+        <li><code>content_scripts (&lt;all_urls&gt;)</code> — Applies user-configured privacy blur CSS classes locally on webpages (including dynamic single-page apps such as Stripe, PayPal, Gmail, Outlook Web, WhatsApp Web, and Telegram Web) immediately on load so sensitive values stay obscured. Page content is never logged, copied, or transmitted anywhere.</li>
+      </ul>
+
+      <h2>4. Offline Pro License Verification</h2>
+      <p>
+        If you upgrade to ScreenShield Neo Pro ($9 one-time), your license key (<code>SSN1-...</code>) is verified mathematically
+        <strong>100% offline</strong> inside your browser using the native WebCrypto API (ECDSA P-256 public key embedded in the extension).
+        Your key is never sent over the internet.
+      </p>
+
+      <h2>5. Third-Party Checkout &amp; Hosting</h2>
+      <p>
+        Optional Pro purchases are processed by third-party platforms (Payhip or Buy Me a Coffee) under their respective privacy policies.
+        This documentation website (<code>screenshield.cuongthethoi.com</code>) is served as static assets via Cloudflare without tracking cookies.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        If you have privacy or security questions, email <a href="mailto:contact@cuongthethoi.com">contact@cuongthethoi.com</a>
+        or open an issue at <a href="https://github.com/cuongneo/ScreenShieldNeo/issues" target="_blank" rel="noopener noreferrer">github.com/cuongneo/ScreenShieldNeo/issues</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container foot-inner">
+      <span>© 2026 ScreenShield Neo · Zero Data Collection</span>
+      <a href="index.html">Home</a>
+    </div>
+  </footer>
+</body>
+</html>

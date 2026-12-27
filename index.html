@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScreenShield Neo — Privacy Blur Extension for Chrome &amp; Edge</title>
+  <meta name="description" content="Blur bank balances, emails, phone numbers, API keys, card numbers, and private chats in 10ms before sharing your screen on Zoom, Meet, Teams, or OBS. 100% offline. Free &amp; $9 Lifetime Pro." />
+  <link rel="canonical" href="https://screenshield.cuongthethoi.com/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ScreenShield Neo — Share Your Screen. Never Leak Secrets." />
+  <meta property="og:description" content="100% offline Manifest V3 privacy blur extension for Google Chrome &amp; Microsoft Edge. 6 smart auto-blur detectors, domain memory, tab title cloak. $9 lifetime Pro." />
+  <meta property="og:url" content="https://screenshield.cuongthethoi.com/" />
+  <meta property="og:image" content="https://screenshield.cuongthethoi.com/og-cover.png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ScreenShield Neo — Privacy Blur for Chrome &amp; Edge" />
+  <meta name="twitter:description" content="Auto-blur balances, emails, API keys, cards &amp; chats during screen shares. Zero data collection. $9 one-time Pro." />
+  <meta name="twitter:image" content="https://screenshield.cuongthethoi.com/og-cover.png" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "ScreenShield Neo",
+        "applicationCategory": "BrowserApplication",
+        "operatingSystem": "Google Chrome, Microsoft Edge (Chromium MV3)",
+        "softwareVersion": "1.0.0",
+        "url": "https://screenshield.cuongthethoi.com/",
+        "downloadUrl": "https://github.com/cuongneo/ScreenShieldNeo/releases/download/v1.0.0/ScreenShield-Neo-v1.0.0-Store.zip",
+        "description": "100% offline browser privacy extension that blurs balances, emails, phone numbers, API keys, card numbers, and webmail/chat sidebars during screen sharing and video recording.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free Edition",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro Lifetime Edition",
+            "price": "9.00",
+            "priceCurrency": "USD"
+          }
+        ],
+        "author": {
+          "@type": "Person",
+          "name": "Cuong Neo",
+          "url": "https://bio.cuongthethoi.com"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does ScreenShield Neo send my page data or license key to any server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. ScreenShield Neo is 100% offline and local-first. Zero network requests are made while scanning webpages. Pro license keys are verified mathematically inside your browser using WebCrypto ECDSA P-256."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it break React, Vue, or Stripe dashboards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Smart Auto-Blur uses a safe TreeWalker algorithm with zero innerHTML mutations, preferring CSS classes on leaf nodes so framework event listeners remain intact."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the $9 Pro plan a subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It is a single one-time payment of $9 USD for a lifetime license key covering all v1.x updates with zero recurring fees."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which browsers are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Google Chrome, Microsoft Edge, and other Chromium Manifest V3 browsers (Brave, Arc, Vivaldi)."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <img src="favicon.svg" alt="ScreenShield Neo Logo" />
+        <span>ScreenShield Neo</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#demo" data-i18n="nav_demo">Live Demo</a>
+        <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Privacy</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="langToggle" class="pill-btn" type="button" aria-label="Switch language">VI</button>
+        <button id="themeToggle" class="pill-btn" type="button" aria-label="Switch theme">☀️</button>
+        <a href="#buy-pro" data-open-pro class="btn btn-primary btn-sm">Pro $9</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow" data-i18n="eyebrow">100% Offline · Chrome &amp; Microsoft Edge (MV3) · Zero Data Collection</span>
+        <h1>
+          <span data-i18n="hero_h1_a">Share Your Screen.</span><br />
+          <span class="grad-text" data-i18n="hero_h1_b">Never Leak Secrets.</span>
+        </h1>
+        <p class="lead" data-i18n="hero_lead">
+          Blur bank balances, customer emails, phone numbers, API keys, card numbers, and private chats in 10ms before every Zoom, Google Meet, Microsoft Teams, or OBS call.
+        </p>
+        <div class="hero-cta">
+          <a href="https://github.com/cuongneo/ScreenShieldNeo/releases/download/v1.0.0/ScreenShield-Neo-v1.0.0-Store.zip" class="btn btn-secondary" data-i18n="cta_free">Download Free v1.0.0</a>
+          <a href="#buy-pro" data-open-pro class="btn btn-primary" data-i18n="cta_pro">Get Pro Lifetime — $9</a>
+        </div>
+        <div class="trust-strip">
+          <span>🔒 <span data-i18n="trust_1">Zero network requests</span></span>
+          <span>🌐 <span data-i18n="trust_2">Works on Chrome &amp; Edge</span></span>
+          <span>💎 <span data-i18n="trust_3">No subscription ever</span></span>
+          <span>⌨️ <code>Alt+Shift+B</code> Panic Toggle</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Demo -->
+    <section id="demo">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker" data-i18n="demo_kicker">Interactive Sandbox</span>
+          <h2 data-i18n="demo_title">Try ScreenShield Neo Right Here</h2>
+          <p data-i18n="demo_desc">Toggle Panic Blur, slide intensity, disable individual detectors, click any cell to blur it manually, or hold Alt + hover to peek.</p>
+        </div>
+
+        <div class="demo-wrap">
+          <div class="demo-toolbar">
+            <div class="demo-toggles">
+              <label class="chip-toggle"><input type="checkbox" data-demo-rule="currency" checked /> Balances</label>
+              <label class="chip-toggle"><input type="checkbox" data-demo-rule="emails" checked /> Emails</label>
+              <label class="chip-toggle"><input type="checkbox" data-demo-rule="phones" checked /> Phones</label>
+              <label class="chip-toggle"><input type="checkbox" data-demo-rule="secrets" checked /> API Keys</label>
+              <label class="chip-toggle"><input type="checkbox" data-demo-rule="cards" checked /> Cards</label>
+              <label class="chip-toggle"><input type="checkbox" id="demoCloakToggle" checked /> Title Cloak</label>
+            </div>
+            <div class="demo-right">
+              <div class="slider-wrap">
+                <span>Blur</span>
+                <input id="demoSlider" type="range" min="4" max="24" value="10" />
+                <span id="demoSliderVal" class="mono">10px</span>
+              </div>
+              <button id="demoPanicBtn" class="btn btn-primary btn-sm" type="button">Panic Blur: ON</button>
+            </div>
+          </div>
+
+          <div id="demoBoard" class="demo-board peek-on">
+            <div class="demo-browser-bar">
+              <div class="demo-dots"><span></span><span></span><span></span></div>
+              <div class="demo-tab-title" id="demoTabTitle">Workspace — Shared Tab</div>
+              <span class="mono">demo.stripe-like.local</span>
+            </div>
+            <div class="demo-body">
+              <div class="kpi-grid">
+                <div class="kpi-card">
+                  <small>30-Day Gross Revenue</small>
+                  <strong class="demo-secret demo-blurred" data-rule="currency">$84,210.40</strong>
+                </div>
+                <div class="kpi-card">
+                  <small>VN Settlement Balance</small>
+                  <strong class="demo-secret demo-blurred" data-rule="currency">128.500.000 ₫</strong>
+                </div>
+                <div class="kpi-card">
+                  <small>Corporate Card</small>
+                  <strong class="demo-secret demo-blurred" data-rule="cards">4242 8810 4920 1108</strong>
+                </div>
+              </div>
+              <div class="demo-table-wrap">
+                <table class="demo-table">
+                  <thead>
+                    <tr>
+                      <th>Customer / Resource</th>
+                      <th>Sensitive Value (Sample Data)</th>
+                      <th>Phone</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Acme Studio LLC</td>
+                      <td><span class="demo-secret demo-blurred mono" data-rule="emails">billing@acme-studio.io</span></td>
+                      <td><span class="demo-secret demo-blurred mono" data-rule="phones">+1 415 555 0198</span></td>
+                      <td class="status-ok">Paid</td>
+                    </tr>
+                    <tr>
+                      <td>Minh Tech Co.</td>
+                      <td><span class="demo-secret demo-blurred mono" data-rule="emails">founder@minhtech.vn</span></td>
+                      <td><span class="demo-secret demo-blurred mono" data-rule="phones">0912 345 678</span></td>
+                      <td class="status-ok">Paid</td>
+                    </tr>
+                    <tr>
+                      <td>Production API Key</td>
+                      <td colspan="2"><span class="demo-secret demo-blurred mono" data-rule="secrets">sk-proj-94a8f2c01b3d4e5f6a7b8c9d0e</span></td>
+                      <td class="status-ok">Protected</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <p class="demo-hint" data-i18n="demo_hint">Tip: Click any KPI card or table cell to toggle manual blur · Hold Alt + hover any blurred item to peek safely.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker" data-i18n="feat_kicker">Built for Privacy &amp; Speed</span>
+          <h2 data-i18n="feat_title">Every Safeguard Before You Click Share Screen</h2>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <span class="card-icon">⚡</span>
+            <h3>10ms Panic Blur Toggle</h3>
+            <p>Press <code>Alt+Shift+B</code> anywhere to blur or reveal every sensitive rule instantly before clicking Share Screen on Zoom, Meet, Teams, or OBS.</p>
+          </div>
+          <div class="card">
+            <span class="card-icon">🎯</span>
+            <h3>Click-to-Blur Picker</h3>
+            <p>Press <code>Alt+Shift+X</code>, hover any element with a clean highlight outline, click to blur/unblur. Press <code>Esc</code> to exit.</p>
+          </div>
+          <div class="card">
+            <span class="card-icon">🤖</span>
+            <h3>6 Smart Auto-Blur Detectors</h3>
+            <p>TreeWalker-safe engine (zero <code>innerHTML</code>): Balances &amp; Currency, Emails, Phone Numbers, API Keys/JWTs, Card Numbers, and Webmail/Chat sidebars.</p>
+          </div>
+          <div class="card">
+            <span class="card-icon">💬</span>
+            <h3>Gmail, Outlook &amp; Chat Shield</h3>
+            <p>Automatically obscures sender names, subjects, and chat previews in Gmail, Outlook Web, WhatsApp Web, and Telegram Web.</p>
+          </div>
+          <div class="card">
+            <span class="card-icon">🧠</span>
+            <h3>Domain Memory + SPA Observer</h3>
+            <p>Saves rules per hostname locally and applies a lightweight 120ms-debounced <code>MutationObserver</code> so dynamic Stripe/PayPal updates blur on load.</p>
+          </div>
+          <div class="card">
+            <span class="card-icon">🔐</span>
+            <h3>Offline ECDSA P-256 License</h3>
+            <p>Pro keys verify mathematically inside your browser using WebCrypto. Zero phone-home checks, zero telemetry, zero accounts required.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker" data-i18n="price_kicker">Simple One-Time Pricing</span>
+          <h2 data-i18n="price_title">Free Forever or $9 Lifetime Pro</h2>
+          <p data-i18n="price_desc">No monthly SaaS tax. Pay once, receive an offline ECDSA P-256 license key, keep it forever.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <div>
+              <h3>Free Edition</h3>
+              <div class="price-amount">$0</div>
+              <div class="price-sub">Free forever · No signup</div>
+            </div>
+            <ul class="feat-list">
+              <li><span class="tick">✓</span> Click-to-Blur Element Picker (<code>Alt+Shift+X</code>)</li>
+              <li><span class="tick">✓</span> Master Panic Blur Toggle (<code>Alt+Shift+B</code>)</li>
+              <li><span class="tick">✓</span> Adjustable Blur Intensity (4px – 28px)</li>
+              <li><span class="tick">✓</span> Safe Hold <code>Alt</code> + Hover to Peek</li>
+              <li><span class="tick">✓</span> 100% offline · Chrome &amp; Edge MV3</li>
+            </ul>
+            <a href="https://github.com/cuongneo/ScreenShieldNeo/releases/download/v1.0.0/ScreenShield-Neo-v1.0.0-Store.zip" class="btn btn-secondary" data-i18n="free_btn">Download Free ZIP</a>
+          </div>
+
+          <div class="price-card featured" id="buy-pro">
+            <span class="ribbon">Best Value · Lifetime</span>
+            <div>
+              <h3>Pro Lifetime Edition</h3>
+              <div class="price-amount">$9</div>
+              <div class="price-sub">One-time USD · All v1.x updates included</div>
+            </div>
+            <ul class="feat-list">
+              <li><span class="tick">✓</span> Everything in Free Edition</li>
+              <li><span class="tick">✓</span> <strong>6 Smart Auto-Blur Detectors</strong> (Currency, Email, Phone, API Keys, Cards, Webmail/Chat)</li>
+              <li><span class="tick">✓</span> Auto-Apply Domain Memory across reloads &amp; SPAs</li>
+              <li><span class="tick">✓</span> Tab Title Cloak (<code>Workspace — Shared Tab</code>)</li>
+              <li><span class="tick">✓</span> Instant ZIP delivery with signed <code>SSN1-...</code> offline license key</li>
+            </ul>
+            <a href="#buy-pro" data-open-pro class="btn btn-primary" data-i18n="pro_btn">Buy Pro Lifetime — $9</a>
+          </div>
+        </div>
+
+        <div class="hash-box mono">
+          Free Release v1.0.0 (<code>ScreenShield-Neo-v1.0.0-Store.zip</code>) SHA-256:<br />
+          <strong id="releaseSha256">aa1036047df210d816eb876e31de263e94a1726c25f4ccae94cd67cf149900d5</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker" data-i18n="faq_kicker">FAQ</span>
+          <h2 data-i18n="faq_title">Common Questions</h2>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>Does ScreenShield Neo collect or transmit any browsing data?</summary>
+            <p>Never. Every single blur rule, DOM scan, and license verification runs 100% locally inside Chrome or Microsoft Edge. Read our full <a href="privacy.html">Zero Data Collection Privacy Policy</a>.</p>
+          </details>
+          <details>
+            <summary>Will it break Stripe, PayPal, React, or Vue dashboards?</summary>
+            <p>No. Smart Auto-Blur strictly uses <code>TreeWalker</code> and pure DOM APIs — zero <code>innerHTML</code> — and applies CSS classes to leaf elements whenever possible so framework listeners keep working normally.</p>
+          </details>
+          <details>
+            <summary>How does the offline Pro license key work?</summary>
+            <p>After purchasing for $9, you download a ZIP containing <code>YOUR-PRO-LICENSE-KEY.txt</code>. Paste the <code>SSN1-...</code> key inside the extension popup and click Activate. Your browser verifies the cryptographic ECDSA P-256 signature locally without contacting any server.</p>
+          </details>
+          <details>
+            <summary>How do I install the ZIP right now before Chrome/Edge Store approval?</summary>
+            <p>Unzip <code>ScreenShield-Neo-v1.0.0-Store.zip</code>, open <code>chrome://extensions</code> or <code>edge://extensions</code>, enable <strong>Developer mode</strong>, click <strong>Load unpacked</strong>, and select the unzipped folder containing <code>manifest.json</code>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot-inner">
+      <span>© 2026 ScreenShield Neo · Built by <a href="https://bio.cuongthethoi.com" target="_blank" rel="noopener noreferrer">Cuong Neo</a></span>
+      <div class="foot-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="llms.txt">llms.txt</a>
+        <a href="https://github.com/cuongneo/ScreenShieldNeo" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/cuongneo/ScreenShieldNeo/issues" target="_blank" rel="noopener noreferrer">Support Issues</a>
+        <a href="mailto:contact@cuongthethoi.com">contact@cuongthethoi.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Buy Pro Modal -->
+  <div id="proModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="proModalTitle">
+    <div class="modal">
+      <button id="modalClose" class="modal-close" type="button" aria-label="Close">&times;</button>
+      <h3 id="proModalTitle" data-i18n="modal_title">Get ScreenShield Neo Pro — $9 Lifetime</h3>
+      <p data-i18n="modal_desc">One-time payment via Payhip or Buy Me a Coffee. Instant ZIP download includes the extension plus your signed offline SSN1-... Pro license key.</p>
+      <div class="modal-actions">
+        <a id="payhipBtn" href="https://payhip.com/VietnamRoad" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="modal_payhip">Buy on Payhip — $9 (Instant ZIP)</a>
+        <a id="bmcBtn" href="https://buymeacoffee.com/cuongthethoi/extras" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="modal_bmc">Buy on Buy Me a Coffee — $9 (Extras)</a>
+      </div>
+      <p class="modal-note" data-i18n="modal_note">Need help or custom team licensing? Email contact@cuongthethoi.com</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

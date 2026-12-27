@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://screenshield.cuongthethoi.com/sitemap.xml

@@ -1,0 +1,19 @@
+# ScreenShield Neo
+
+> 100% offline Manifest V3 privacy blur extension for Google Chrome and Microsoft Edge. Blurs bank balances, emails, phone numbers, API keys, card numbers, and webmail/chat sidebars during screen sharing and video recording (Zoom, Meet, Teams, OBS).
+
+## Key Facts
+- Website: https://screenshield.cuongthethoi.com/
+- Privacy Policy (Zero Data Collection): https://screenshield.cuongthethoi.com/privacy.html
+- GitHub Releases: https://github.com/cuongneo/ScreenShieldNeo/releases
+- Support: contact@cuongthethoi.com
+- Creator: Cuong Neo (https://bio.cuongthethoi.com)
+
+## Editions & Pricing
+- **Free Edition ($0 forever):** Click-to-Blur Element Picker (`Alt+Shift+X`), Master Panic Blur Toggle (`Alt+Shift+B`), Blur Intensity slider (4px–28px), Hold `Alt` + Hover to Peek.
+- **Pro Lifetime Edition ($9 USD one-time, no subscription):** 6 Smart Auto-Blur Detectors (Balances & Currency, Emails, Phone Numbers, API Keys & Secrets, Card & Account Numbers, Webmail & Chat Sidebar Privacy for Gmail/Outlook/WhatsApp/Telegram), Auto-Apply Domain Memory with 120ms debounced MutationObserver, Tab Title Cloak (`Workspace — Shared Tab`).
+
+## Security & Architecture
+- 100% offline / local-first. Zero external network requests.
+- Safe `TreeWalker` DOM scanning — zero `innerHTML` mutations, preserving React/Vue event listeners.
+- Pro licenses verified strictly offline via WebCrypto `ECDSA P-256`.

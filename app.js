@@ -3,8 +3,8 @@
 
 // Easy single-place URL config for live checkout links
 const STORE_CONFIG = {
-  payhipUrl: "https://payhip.com/cuongthethoi",
-  bmcUrl: "https://buymeacoffee.com/cuongthethoi/extras",
+  payhipUrl: "https://payhip.com/b/GKmRd",
+  bmcUrl: "https://buymeacoffee.com/cuongthethoi/e/617430",
   releaseUrl: "https://github.com/cuongneo/ScreenShieldNeo/releases/download/v1.0.0/ScreenShield-Neo-v1.0.0-Store.zip",
   repoUrl: "https://github.com/cuongneo/ScreenShieldNeo"
 };

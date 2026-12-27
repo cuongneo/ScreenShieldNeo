@@ -44,7 +44,8 @@ const I18N = {
     modal_desc: "One-time payment via Payhip or Buy Me a Coffee. Instant ZIP download includes the extension plus your signed offline SSN1-... Pro license key.",
     modal_payhip: "Buy on Payhip — $9 (Instant ZIP)",
     modal_bmc: "Buy on Buy Me a Coffee — $9 (Extras)",
-    modal_note: "Need help or custom team licensing? Email contact@cuongthethoi.com"
+    modal_note: "Need help or custom team licensing? Email contact@cuongthethoi.com",
+    eco_label: "NeoC Software Ecosystem:"
   },
   vi: {
     nav_demo: "Dùng thử",
@@ -80,7 +81,8 @@ const I18N = {
     modal_desc: "Thanh toán 1 lần qua Payhip hoặc Buy Me a Coffee. Tải ngay file ZIP gồm tiện ích và mã bản quyền SSN1-... kích hoạt offline tức thì.",
     modal_payhip: "Mua trên Payhip — $9 (Tải ZIP ngay)",
     modal_bmc: "Mua trên Buy Me a Coffee — $9",
-    modal_note: "Cần hỗ trợ hoặc mua cho đội nhóm? Liên hệ contact@cuongthethoi.com"
+    modal_note: "Cần hỗ trợ hoặc mua cho đội nhóm? Liên hệ contact@cuongthethoi.com",
+    eco_label: "Hệ sinh thái Phần mềm NeoC:"
   }
 };
 

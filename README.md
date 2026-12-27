@@ -36,3 +36,11 @@ This public repository hosts the static website, privacy policy, documentation, 
 
 ## Checksum (`v1.0.0`)
 - `ScreenShield-Neo-v1.0.0-Store.zip` SHA-256: `90ecda0ea84cd2611687ff179273c03644e2b210497931cf7cb632b3eab8f1f5`
+
+## NeoC Software Ecosystem
+- **KeepDriveNeo v3.3.9:** https://keepdriveneo.cuongthethoi.com — Crash-safe Google Drive & Multi-Cloud manager (Windows & macOS).
+- **SweepNeo v1.2.3:** https://sweepneo.cuongthethoi.com — Safe Trash-first disk cleaner (Windows & macOS, Inno Setup 6).
+- **TickNeo v2.3.3:** https://tickneo.cuongthethoi.com — AI task bridge (`TickAI`) & daily task manager (`TickDaily`).
+- **FrameNeo v2.1.0:** https://frameneo.cuongthethoi.com — Google Photos smart digital frame (Android 5.0+ & iPhone/iPad PWA).
+- **Sổ Thuế HKD — TaxNeo v1.0.0:** https://sothue.cuongthethoi.com — 100% Offline PWA for Vietnam Household Business tax 2026–2027 & ledger export.
+- **Blog & Hub:** [cuongthethoi.com](https://www.cuongthethoi.com) · [bio.cuongthethoi.com](https://bio.cuongthethoi.com)

@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ScreenShield Neo — Privacy Blur Extension for Chrome &amp; Edge</title>
   <meta name="description" content="Blur bank balances, emails, phone numbers, API keys, card numbers, and private chats in 10ms before sharing your screen on Zoom, Meet, Teams, or OBS. 100% offline. Free &amp; $9 Lifetime Pro." />
+  <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://screenshield.cuongthethoi.com/" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
@@ -13,6 +14,8 @@
   <meta property="og:description" content="100% offline Manifest V3 privacy blur extension for Google Chrome &amp; Microsoft Edge. 6 smart auto-blur detectors, domain memory, tab title cloak. $9 lifetime Pro." />
   <meta property="og:url" content="https://screenshield.cuongthethoi.com/" />
   <meta property="og:image" content="https://screenshield.cuongthethoi.com/og-cover.png" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="1200" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="ScreenShield Neo — Privacy Blur for Chrome &amp; Edge" />
@@ -26,7 +29,25 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": "https://screenshield.cuongthethoi.com/#org",
+        "name": "ScreenShield Neo",
+        "url": "https://screenshield.cuongthethoi.com/",
+        "sameAs": [
+          "https://bio.cuongthethoi.com",
+          "https://github.com/cuongneo/ScreenShieldNeo"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://screenshield.cuongthethoi.com/#website",
+        "url": "https://screenshield.cuongthethoi.com/",
+        "name": "ScreenShield Neo",
+        "publisher": { "@id": "https://screenshield.cuongthethoi.com/#org" }
+      },
+      {
         "@type": "SoftwareApplication",
+        "@id": "https://screenshield.cuongthethoi.com/#software",
         "name": "ScreenShield Neo",
         "applicationCategory": "BrowserApplication",
         "operatingSystem": "Google Chrome, Microsoft Edge (Chromium MV3)",
@@ -39,13 +60,15 @@
             "@type": "Offer",
             "name": "Free Edition",
             "price": "0",
-            "priceCurrency": "USD"
+            "priceCurrency": "USD",
+            "url": "https://github.com/cuongneo/ScreenShieldNeo/releases/download/v1.0.0/ScreenShield-Neo-v1.0.0-Store.zip"
           },
           {
             "@type": "Offer",
             "name": "Pro Lifetime Edition",
             "price": "9.00",
-            "priceCurrency": "USD"
+            "priceCurrency": "USD",
+            "url": "https://payhip.com/b/GKmRd"
           }
         ],
         "author": {
@@ -372,8 +395,8 @@
       <h3 id="proModalTitle" data-i18n="modal_title">Get ScreenShield Neo Pro — $9 Lifetime</h3>
       <p data-i18n="modal_desc">One-time payment via Payhip or Buy Me a Coffee. Instant ZIP download includes the extension plus your signed offline SSN1-... Pro license key.</p>
       <div class="modal-actions">
-        <a id="payhipBtn" href="https://payhip.com/cuongthethoi" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="modal_payhip">Buy on Payhip — $9 (Instant ZIP)</a>
-        <a id="bmcBtn" href="https://buymeacoffee.com/cuongthethoi/extras" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="modal_bmc">Buy on Buy Me a Coffee — $9 (Extras)</a>
+        <a id="payhipBtn" href="https://payhip.com/b/GKmRd" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="modal_payhip">Buy on Payhip — $9 (Instant ZIP)</a>
+        <a id="bmcBtn" href="https://buymeacoffee.com/cuongthethoi/e/617430" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="modal_bmc">Buy on Buy Me a Coffee — $9 (Extras)</a>
       </div>
       <p class="modal-note" data-i18n="modal_note">Need help or custom team licensing? Email contact@cuongthethoi.com</p>
     </div>

@@ -4,6 +4,7 @@
 
 ## Key Facts
 - Website: https://screenshield.cuongthethoi.com/
+- Microsoft Edge Add-ons (Official 1-Click Install): https://microsoftedge.microsoft.com/addons/detail/kblmmpkkejngllikhjbnkaijilljonbe
 - Privacy Policy (Zero Data Collection): https://screenshield.cuongthethoi.com/privacy.html
 - GitHub Releases: https://github.com/cuongneo/ScreenShieldNeo/releases
 - Free Edition v1.0.0 Download: https://github.com/cuongneo/ScreenShieldNeo/releases/download/v1.0.0/ScreenShield-Neo-v1.0.0-Store.zip (SHA-256: 90ECDA0EA84CD2611687FF179273C03644E2B210497931CF7CB632B3EAB8F1F5)

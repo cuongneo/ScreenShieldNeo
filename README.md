@@ -5,6 +5,7 @@
 100% offline Manifest V3 privacy blur extension for **Google Chrome** and **Microsoft Edge**. Protect balances, emails, phone numbers, API keys, card numbers, and private chats in 10ms before every Zoom, Google Meet, Microsoft Teams, or OBS session.
 
 - **Website & Live Demo:** https://screenshield.cuongthethoi.com
+- **Microsoft Edge Add-ons (1-Click Install):** https://microsoftedge.microsoft.com/addons/detail/kblmmpkkejngllikhjbnkaijilljonbe
 - **Privacy Policy (Zero Data Collection):** https://screenshield.cuongthethoi.com/privacy.html
 - **Latest Free Release (`v1.0.0`):** https://github.com/cuongneo/ScreenShieldNeo/releases/tag/v1.0.0
 - **Pro Lifetime ($9 One-Time):** [Payhip](https://payhip.com/b/GKmRd) · [Buy Me a Coffee](https://buymeacoffee.com/cuongthethoi/e/617430)

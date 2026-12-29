@@ -3,6 +3,7 @@
 
 // Easy single-place URL config for live checkout links
 const STORE_CONFIG = {
+  edgeStoreUrl: "https://microsoftedge.microsoft.com/addons/detail/kblmmpkkejngllikhjbnkaijilljonbe",
   payhipUrl: "https://payhip.com/b/GKmRd",
   bmcUrl: "https://buymeacoffee.com/cuongthethoi/e/617430",
   releaseUrl: "https://github.com/cuongneo/ScreenShieldNeo/releases/download/v1.0.0/ScreenShield-Neo-v1.0.0-Store.zip",
@@ -20,7 +21,8 @@ const I18N = {
     hero_h1_a: "Share Your Screen.",
     hero_h1_b: "Never Leak Secrets.",
     hero_lead: "Blur bank balances, customer emails, phone numbers, API keys, card numbers, and private chats in 10ms before every Zoom, Google Meet, Microsoft Teams, or OBS call.",
-    cta_free: "Download Free v1.0.0",
+    cta_edge: "Install on Edge Store (Free)",
+    cta_free: "Download Free ZIP",
     cta_pro: "Get Pro Lifetime — $9",
     trust_1: "Zero network requests",
     trust_2: "Works on Chrome & Edge",
@@ -57,7 +59,8 @@ const I18N = {
     hero_h1_a: "Chia Sẻ Màn Hình.",
     hero_h1_b: "Không Bao Giờ Lộ Dữ Liệu.",
     hero_lead: "Tự động làm mờ số dư, email, số điện thoại, API key, số thẻ và tin nhắn riêng tư trong 10ms trước mọi buổi Zoom, Meet, Teams hay quay OBS.",
-    cta_free: "Tải Bản Free v1.0.0",
+    cta_edge: "Cài 1 Chạm Trên Edge Store",
+    cta_free: "Tải ZIP Bản Free",
     cta_pro: "Mua Pro Trọn Đời — $9",
     trust_1: "0 kết nối máy chủ ngoài",
     trust_2: "Dùng cho cả Chrome & Edge",

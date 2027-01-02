@@ -9,7 +9,7 @@
 - **Microsoft Edge Add-ons (1-Click Install):** https://microsoftedge.microsoft.com/addons/detail/kblmmpkkejngllikhjbnkaijilljonbe
 - **Privacy Policy (Zero Data Collection):** https://screenshield.cuongthethoi.com/privacy.html
 - **Latest Free Release (`v1.0.0`):** https://github.com/cuongneo/ScreenShieldNeo/releases/tag/v1.0.0
-- **Pro Lifetime ($9 One-Time):** [Payhip](https://payhip.com/b/GKmRd) · [Buy Me a Coffee](https://buymeacoffee.com/cuongthethoi/e/617430)
+- **Pro Lifetime ($9 One-Time):** [Polar.sh](https://buy.polar.sh/polar_cl_tel9yTZ5RaqKQgf0I06aQJ8vfuAsCOJAPCAvk1k7I7F) · [Payhip](https://payhip.com/b/GKmRd) · [Buy Me a Coffee](https://buymeacoffee.com/cuongthethoi/e/617430)
 - **Security Policy:** [SECURITY.md](SECURITY.md)
 - **Support / Bug Reports:** https://github.com/cuongneo/ScreenShieldNeo/issues · `contact@cuongthethoi.com`
 

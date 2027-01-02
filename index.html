@@ -65,7 +65,14 @@
           },
           {
             "@type": "Offer",
-            "name": "Pro Lifetime Edition",
+            "name": "Pro Lifetime Edition (Polar.sh)",
+            "price": "9.00",
+            "priceCurrency": "USD",
+            "url": "https://buy.polar.sh/polar_cl_tel9yTZ5RaqKQgf0I06aQJ8vfuAsCOJAPCAvk1k7I7F"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro Lifetime Edition (Payhip)",
             "price": "9.00",
             "priceCurrency": "USD",
             "url": "https://payhip.com/b/GKmRd"
@@ -179,12 +186,12 @@
         <div class="demo-wrap">
           <div class="demo-toolbar">
             <div class="demo-toggles">
-              <label class="chip-toggle"><input type="checkbox" data-demo-rule="currency" checked /> Balances</label>
-              <label class="chip-toggle"><input type="checkbox" data-demo-rule="emails" checked /> Emails</label>
-              <label class="chip-toggle"><input type="checkbox" data-demo-rule="phones" checked /> Phones</label>
-              <label class="chip-toggle"><input type="checkbox" data-demo-rule="secrets" checked /> API Keys</label>
-              <label class="chip-toggle"><input type="checkbox" data-demo-rule="cards" checked /> Cards</label>
-              <label class="chip-toggle"><input type="checkbox" id="demoCloakToggle" checked /> Title Cloak</label>
+              <label class="chip-toggle"><input type="checkbox" data-demo-rule="currency" checked /> <span data-i18n="rule_currency">Balances</span></label>
+              <label class="chip-toggle"><input type="checkbox" data-demo-rule="emails" checked /> <span data-i18n="rule_emails">Emails</span></label>
+              <label class="chip-toggle"><input type="checkbox" data-demo-rule="phones" checked /> <span data-i18n="rule_phones">Phones</span></label>
+              <label class="chip-toggle"><input type="checkbox" data-demo-rule="secrets" checked /> <span data-i18n="rule_secrets">API Keys</span></label>
+              <label class="chip-toggle"><input type="checkbox" data-demo-rule="cards" checked /> <span data-i18n="rule_cards">Cards</span></label>
+              <label class="chip-toggle"><input type="checkbox" id="demoCloakToggle" checked /> <span data-i18n="rule_cloak">Title Cloak</span></label>
             </div>
             <div class="demo-right">
               <div class="slider-wrap">
@@ -265,33 +272,33 @@
         <div class="grid-3">
           <div class="card">
             <span class="card-icon">⚡</span>
-            <h3>10ms Panic Blur Toggle</h3>
-            <p>Press <code>Alt+Shift+B</code> anywhere to blur or reveal every sensitive rule instantly before clicking Share Screen on Zoom, Meet, Teams, or OBS.</p>
+            <h3 data-i18n="f1_t">10ms Panic Blur Toggle</h3>
+            <p data-i18n-html="f1_d">Press <code>Alt+Shift+B</code> anywhere to blur or reveal every sensitive rule instantly before clicking Share Screen on Zoom, Meet, Teams, or OBS.</p>
           </div>
           <div class="card">
             <span class="card-icon">🎯</span>
-            <h3>Click-to-Blur Picker</h3>
-            <p>Press <code>Alt+Shift+X</code>, hover any element with a clean highlight outline, click to blur/unblur. Press <code>Esc</code> to exit.</p>
+            <h3 data-i18n="f2_t">Click-to-Blur Picker</h3>
+            <p data-i18n-html="f2_d">Press <code>Alt+Shift+X</code>, hover any element with a clean highlight outline, click to blur/unblur. Press <code>Esc</code> to exit.</p>
           </div>
           <div class="card">
             <span class="card-icon">🤖</span>
-            <h3>6 Smart Auto-Blur Detectors</h3>
-            <p>TreeWalker-safe engine (zero <code>innerHTML</code>): Balances &amp; Currency, Emails, Phone Numbers, API Keys/JWTs, Card Numbers, and Webmail/Chat sidebars.</p>
+            <h3 data-i18n="f3_t">6 Smart Auto-Blur Detectors</h3>
+            <p data-i18n-html="f3_d">TreeWalker-safe engine (zero <code>innerHTML</code>): Balances &amp; Currency, Emails, Phone Numbers, API Keys/JWTs, Card Numbers, and Webmail/Chat sidebars.</p>
           </div>
           <div class="card">
             <span class="card-icon">💬</span>
-            <h3>Gmail, Outlook &amp; Chat Shield</h3>
-            <p>Automatically obscures sender names, subjects, and chat previews in Gmail, Outlook Web, WhatsApp Web, and Telegram Web.</p>
+            <h3 data-i18n="f4_t">Gmail, Outlook &amp; Chat Shield</h3>
+            <p data-i18n="f4_d">Automatically obscures sender names, subjects, and chat previews in Gmail, Outlook Web, WhatsApp Web, and Telegram Web.</p>
           </div>
           <div class="card">
             <span class="card-icon">🧠</span>
-            <h3>Domain Memory + SPA Observer</h3>
-            <p>Saves rules per hostname locally and applies a lightweight 120ms-debounced <code>MutationObserver</code> so dynamic Stripe/PayPal updates blur on load.</p>
+            <h3 data-i18n="f5_t">Domain Memory + SPA Observer</h3>
+            <p data-i18n-html="f5_d">Saves rules per hostname locally and applies a lightweight 120ms-debounced <code>MutationObserver</code> so dynamic Stripe/PayPal updates blur on load.</p>
           </div>
           <div class="card">
             <span class="card-icon">🔐</span>
-            <h3>Offline ECDSA P-256 License</h3>
-            <p>Pro keys verify mathematically inside your browser using WebCrypto. Zero phone-home checks, zero telemetry, zero accounts required.</p>
+            <h3 data-i18n="f6_t">Offline ECDSA P-256 License</h3>
+            <p data-i18n="f6_d">Pro keys verify mathematically inside your browser using WebCrypto. Zero phone-home checks, zero telemetry, zero accounts required.</p>
           </div>
         </div>
       </div>
@@ -309,16 +316,16 @@
         <div class="pricing-grid">
           <div class="price-card">
             <div>
-              <h3>Free Edition</h3>
+              <h3 data-i18n="free_title">Free Edition</h3>
               <div class="price-amount">$0</div>
-              <div class="price-sub">Free forever · No signup</div>
+              <div class="price-sub" data-i18n="free_sub">Free forever · No signup</div>
             </div>
             <ul class="feat-list">
-              <li><span class="tick">✓</span> Click-to-Blur Element Picker (<code>Alt+Shift+X</code>)</li>
-              <li><span class="tick">✓</span> Master Panic Blur Toggle (<code>Alt+Shift+B</code>)</li>
-              <li><span class="tick">✓</span> Adjustable Blur Intensity (4px – 28px)</li>
-              <li><span class="tick">✓</span> Safe Hold <code>Alt</code> + Hover to Peek</li>
-              <li><span class="tick">✓</span> 100% offline · Chrome &amp; Edge MV3</li>
+              <li><span class="tick">✓</span><span data-i18n-html="free_l1">Click-to-Blur Element Picker (<code>Alt+Shift+X</code>)</span></li>
+              <li><span class="tick">✓</span><span data-i18n-html="free_l2">Master Panic Blur Toggle (<code>Alt+Shift+B</code>)</span></li>
+              <li><span class="tick">✓</span><span data-i18n="free_l3">Adjustable Blur Intensity (4px – 28px)</span></li>
+              <li><span class="tick">✓</span><span data-i18n-html="free_l4">Safe Hold <code>Alt</code> + Hover to Peek</span></li>
+              <li><span class="tick">✓</span><span data-i18n="free_l5">100% offline · Chrome &amp; Edge MV3</span></li>
             </ul>
             <a href="https://chromewebstore.google.com/detail/screenshield-neo-%E2%80%94-privac/ofjdkjmdingoeffnjfnikmiampehffba" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="cta_chrome">Add to Chrome (Free)</a>
             <a href="https://microsoftedge.microsoft.com/addons/detail/kblmmpkkejngllikhjbnkaijilljonbe" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="cta_edge">Install on Edge Store (Free)</a>
@@ -326,18 +333,18 @@
           </div>
 
           <div class="price-card featured" id="buy-pro">
-            <span class="ribbon">Best Value · Lifetime</span>
+            <span class="ribbon" data-i18n="pro_badge">Best Value · Lifetime</span>
             <div>
-              <h3>Pro Lifetime Edition</h3>
+              <h3 data-i18n="pro_title">Pro Lifetime Edition</h3>
               <div class="price-amount">$9</div>
-              <div class="price-sub">One-time USD · All v1.x updates included</div>
+              <div class="price-sub" data-i18n="pro_sub">One-time USD · All v1.x updates included</div>
             </div>
             <ul class="feat-list">
-              <li><span class="tick">✓</span> Everything in Free Edition</li>
-              <li><span class="tick">✓</span> <strong>6 Smart Auto-Blur Detectors</strong> (Currency, Email, Phone, API Keys, Cards, Webmail/Chat)</li>
-              <li><span class="tick">✓</span> Auto-Apply Domain Memory across reloads &amp; SPAs</li>
-              <li><span class="tick">✓</span> Tab Title Cloak (<code>Workspace — Shared Tab</code>)</li>
-              <li><span class="tick">✓</span> Instant ZIP delivery with signed <code>SSN1-...</code> offline license key</li>
+              <li><span class="tick">✓</span><span data-i18n="pro_l1">Everything in Free Edition</span></li>
+              <li><span class="tick">✓</span><span data-i18n-html="pro_l2"><strong>6 Smart Auto-Blur Detectors</strong> (Currency, Email, Phone, API Keys, Cards, Webmail/Chat)</span></li>
+              <li><span class="tick">✓</span><span data-i18n="pro_l3">Auto-Apply Domain Memory across reloads &amp; SPAs</span></li>
+              <li><span class="tick">✓</span><span data-i18n-html="pro_l4">Tab Title Cloak (<code>Workspace — Shared Tab</code>)</span></li>
+              <li><span class="tick">✓</span><span data-i18n-html="pro_l5">Instant ZIP delivery with signed <code>SSN1-...</code> offline license key</span></li>
             </ul>
             <a href="#buy-pro" data-open-pro class="btn btn-primary" data-i18n="pro_btn">Buy Pro Lifetime — $9</a>
           </div>
@@ -359,20 +366,20 @@
         </div>
         <div class="faq-list">
           <details open>
-            <summary>Does ScreenShield Neo collect or transmit any browsing data?</summary>
-            <p>Never. Every single blur rule, DOM scan, and license verification runs 100% locally inside Chrome or Microsoft Edge. Read our full <a href="privacy.html">Zero Data Collection Privacy Policy</a>.</p>
+            <summary data-i18n="faq1_q">Does ScreenShield Neo collect or transmit any browsing data?</summary>
+            <p data-i18n-html="faq1_a">Never. Every single blur rule, DOM scan, and license verification runs 100% locally inside Chrome or Microsoft Edge. Read our full <a href="privacy.html">Zero Data Collection Privacy Policy</a>.</p>
           </details>
           <details>
-            <summary>Will it break Stripe, PayPal, React, or Vue dashboards?</summary>
-            <p>No. Smart Auto-Blur strictly uses <code>TreeWalker</code> and pure DOM APIs — zero <code>innerHTML</code> — and applies CSS classes to leaf elements whenever possible so framework listeners keep working normally.</p>
+            <summary data-i18n="faq2_q">Will it break Stripe, PayPal, React, or Vue dashboards?</summary>
+            <p data-i18n-html="faq2_a">No. Smart Auto-Blur strictly uses <code>TreeWalker</code> and pure DOM APIs — zero <code>innerHTML</code> — and applies CSS classes to leaf elements whenever possible so framework listeners keep working normally.</p>
           </details>
           <details>
-            <summary>How does the offline Pro license key work?</summary>
-            <p>After purchasing for $9, you download a ZIP containing <code>YOUR-PRO-LICENSE-KEY.txt</code>. Paste the <code>SSN1-...</code> key inside the extension popup and click Activate. Your browser verifies the cryptographic ECDSA P-256 signature locally without contacting any server.</p>
+            <summary data-i18n="faq3_q">How does the offline Pro license key work?</summary>
+            <p data-i18n-html="faq3_a">After purchasing for $9, you download a ZIP containing <code>YOUR-PRO-LICENSE-KEY.txt</code>. Paste the <code>SSN1-...</code> key inside the extension popup and click Activate. Your browser verifies the cryptographic ECDSA P-256 signature locally without contacting any server.</p>
           </details>
           <details>
-            <summary>How do I install on Microsoft Edge or Google Chrome?</summary>
-            <p><strong>Google Chrome / Brave / Arc:</strong> Install in 1 click directly from the official <a href="https://chromewebstore.google.com/detail/screenshield-neo-%E2%80%94-privac/ofjdkjmdingoeffnjfnikmiampehffba" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>. <strong>Microsoft Edge:</strong> Install in 1 click directly from the official <a href="https://microsoftedge.microsoft.com/addons/detail/kblmmpkkejngllikhjbnkaijilljonbe" target="_blank" rel="noopener noreferrer">Microsoft Edge Add-ons Store</a>. <strong>Offline ZIP install:</strong> Unzip <code>ScreenShield-Neo-v1.0.0-Store.zip</code>, open <code>chrome://extensions</code> (or <code>edge://extensions</code>), enable <strong>Developer mode</strong>, click <strong>Load unpacked</strong>, and select the folder containing <code>manifest.json</code>.</p>
+            <summary data-i18n="faq4_q">How do I install on Microsoft Edge or Google Chrome?</summary>
+            <p data-i18n-html="faq4_a"><strong>Google Chrome / Brave / Arc:</strong> Install in 1 click directly from the official <a href="https://chromewebstore.google.com/detail/screenshield-neo-%E2%80%94-privac/ofjdkjmdingoeffnjfnikmiampehffba" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>. <strong>Microsoft Edge:</strong> Install in 1 click directly from the official <a href="https://microsoftedge.microsoft.com/addons/detail/kblmmpkkejngllikhjbnkaijilljonbe" target="_blank" rel="noopener noreferrer">Microsoft Edge Add-ons Store</a>. <strong>Offline ZIP install:</strong> Unzip <code>ScreenShield-Neo-v1.0.0-Store.zip</code>, open <code>chrome://extensions</code> (or <code>edge://extensions</code>), enable <strong>Developer mode</strong>, click <strong>Load unpacked</strong>, and select the folder containing <code>manifest.json</code>.</p>
           </details>
         </div>
       </div>
@@ -392,12 +399,12 @@
         <a href="https://bio.cuongthethoi.com" target="_blank" rel="noopener noreferrer">bio.cuongthethoi.com</a>
       </nav>
       <div class="foot-inner">
-        <span>© 2026 ScreenShield Neo · Built by <a href="https://bio.cuongthethoi.com" target="_blank" rel="noopener noreferrer">Cuong Neo</a></span>
+        <span data-i18n-html="foot_copy">© 2026 ScreenShield Neo · Built by <a href="https://bio.cuongthethoi.com" target="_blank" rel="noopener noreferrer">Cuong Neo</a></span>
         <div class="foot-links">
-          <a href="privacy.html">Privacy Policy</a>
+          <a href="privacy.html" data-i18n="foot_privacy">Privacy Policy</a>
           <a href="llms.txt">llms.txt</a>
           <a href="https://github.com/cuongneo/ScreenShieldNeo" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://github.com/cuongneo/ScreenShieldNeo/issues" target="_blank" rel="noopener noreferrer">Support Issues</a>
+          <a href="https://github.com/cuongneo/ScreenShieldNeo/issues" target="_blank" rel="noopener noreferrer" data-i18n="foot_support">Support Issues</a>
           <a href="mailto:contact@cuongthethoi.com">contact@cuongthethoi.com</a>
         </div>
       </div>

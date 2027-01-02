@@ -217,8 +217,8 @@ html[data-theme="light"] .demo-browser-bar { background: rgba(226, 232, 240, 0.6
 .price-amount { font-size: 46px; font-weight: 900; letter-spacing: -0.03em; line-height: 1; }
 .price-sub { font-size: 14px; color: var(--muted); }
 .feat-list { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px; }
-.feat-list li { display: flex; gap: 8px; align-items: flex-start; }
-.feat-list .tick { color: var(--emerald); font-weight: 800; }
+.feat-list li { position: relative; padding-left: 22px; }
+.feat-list .tick { position: absolute; left: 0; top: 0; color: var(--emerald); font-weight: 800; }
 .hash-box {
   background: var(--bg-alt); border: 1px solid var(--border);
   border-radius: 10px; padding: 12px 14px; font-size: 12px; color: var(--muted);

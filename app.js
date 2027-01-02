@@ -5,6 +5,7 @@
 const STORE_CONFIG = {
   chromeStoreUrl: "https://chromewebstore.google.com/detail/screenshield-neo-%E2%80%94-privac/ofjdkjmdingoeffnjfnikmiampehffba",
   edgeStoreUrl: "https://microsoftedge.microsoft.com/addons/detail/kblmmpkkejngllikhjbnkaijilljonbe",
+  polarUrl: "https://buy.polar.sh/polar_cl_tel9yTZ5RaqKQgf0I06aQJ8vfuAsCOJAPCAvk1k7I7F",
   payhipUrl: "https://payhip.com/b/GKmRd",
   bmcUrl: "https://buymeacoffee.com/cuongthethoi/e/617430",
   releaseUrl: "https://github.com/cuongneo/ScreenShieldNeo/releases/download/v1.0.0/ScreenShield-Neo-v1.0.0-Store.zip",
@@ -45,7 +46,8 @@ const I18N = {
     faq_kicker: "FAQ",
     faq_title: "Common Questions",
     modal_title: "Get ScreenShield Neo Pro — $9 Lifetime",
-    modal_desc: "One-time payment via Payhip or Buy Me a Coffee. Instant ZIP download includes the extension plus your signed offline SSN1-... Pro license key.",
+    modal_desc: "One-time payment via Polar.sh, Payhip, or Buy Me a Coffee. Instant ZIP download includes the extension plus your signed offline SSN1-... Pro license key.",
+    modal_polar: "Buy on Polar.sh — $9 (Card / Apple Pay)",
     modal_payhip: "Buy on Payhip — $9 (Instant ZIP)",
     modal_bmc: "Buy on Buy Me a Coffee — $9 (Extras)",
     modal_note: "Need help or custom team licensing? Email contact@cuongthethoi.com",
@@ -84,7 +86,8 @@ const I18N = {
     faq_kicker: "Câu hỏi thường gặp",
     faq_title: "Giải Đáp Nhanh",
     modal_title: "Sở hữu ScreenShield Neo Pro — $9 Trọn Đời",
-    modal_desc: "Thanh toán 1 lần qua Payhip hoặc Buy Me a Coffee. Tải ngay file ZIP gồm tiện ích và mã bản quyền SSN1-... kích hoạt offline tức thì.",
+    modal_desc: "Thanh toán 1 lần qua Polar.sh, Payhip hoặc Buy Me a Coffee. Tải ngay file ZIP gồm tiện ích và mã bản quyền SSN1-... kích hoạt offline tức thì.",
+    modal_polar: "Mua qua Polar.sh — $9 (Thẻ / Apple Pay)",
     modal_payhip: "Mua trên Payhip — $9 (Tải ZIP ngay)",
     modal_bmc: "Mua trên Buy Me a Coffee — $9",
     modal_note: "Cần hỗ trợ hoặc mua cho đội nhóm? Liên hệ contact@cuongthethoi.com",
@@ -153,8 +156,10 @@ function initModal() {
   const modal = document.getElementById("proModal");
   if (!modal) return;
   const closeBtn = document.getElementById("modalClose");
+  const polarLink = document.getElementById("polarBtn");
   const payhipLink = document.getElementById("payhipBtn");
   const bmcLink = document.getElementById("bmcBtn");
+  if (polarLink) polarLink.href = STORE_CONFIG.polarUrl;
   if (payhipLink) payhipLink.href = STORE_CONFIG.payhipUrl;
   if (bmcLink) bmcLink.href = STORE_CONFIG.bmcUrl;
 

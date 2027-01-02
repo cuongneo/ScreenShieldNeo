@@ -3,6 +3,7 @@
 
 // Easy single-place URL config for live checkout links
 const STORE_CONFIG = {
+  chromeStoreUrl: "https://chromewebstore.google.com/detail/screenshield-neo-%E2%80%94-privac/ofjdkjmdingoeffnjfnikmiampehffba",
   edgeStoreUrl: "https://microsoftedge.microsoft.com/addons/detail/kblmmpkkejngllikhjbnkaijilljonbe",
   payhipUrl: "https://payhip.com/b/GKmRd",
   bmcUrl: "https://buymeacoffee.com/cuongthethoi/e/617430",
@@ -21,6 +22,7 @@ const I18N = {
     hero_h1_a: "Share Your Screen.",
     hero_h1_b: "Never Leak Secrets.",
     hero_lead: "Blur bank balances, customer emails, phone numbers, API keys, card numbers, and private chats in 10ms before every Zoom, Google Meet, Microsoft Teams, or OBS call.",
+    cta_chrome: "Add to Chrome (Free)",
     cta_edge: "Install on Edge Store (Free)",
     cta_free: "Download Free ZIP",
     cta_pro: "Get Pro Lifetime — $9",
@@ -59,6 +61,7 @@ const I18N = {
     hero_h1_a: "Chia Sẻ Màn Hình.",
     hero_h1_b: "Không Bao Giờ Lộ Dữ Liệu.",
     hero_lead: "Tự động làm mờ số dư, email, số điện thoại, API key, số thẻ và tin nhắn riêng tư trong 10ms trước mọi buổi Zoom, Meet, Teams hay quay OBS.",
+    cta_chrome: "Cài 1 Chạm Trên Chrome Store",
     cta_edge: "Cài 1 Chạm Trên Edge Store",
     cta_free: "Tải ZIP Bản Free",
     cta_pro: "Mua Pro Trọn Đời — $9",

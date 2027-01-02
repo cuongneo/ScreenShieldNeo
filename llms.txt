@@ -4,6 +4,7 @@
 
 ## Key Facts
 - Website: https://screenshield.cuongthethoi.com/
+- Chrome Web Store (Official 1-Click Install): https://chromewebstore.google.com/detail/screenshield-neo-%E2%80%94-privac/ofjdkjmdingoeffnjfnikmiampehffba
 - Microsoft Edge Add-ons (Official 1-Click Install): https://microsoftedge.microsoft.com/addons/detail/kblmmpkkejngllikhjbnkaijilljonbe
 - Privacy Policy (Zero Data Collection): https://screenshield.cuongthethoi.com/privacy.html
 - GitHub Releases: https://github.com/cuongneo/ScreenShieldNeo/releases

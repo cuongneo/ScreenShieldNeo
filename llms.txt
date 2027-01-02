@@ -24,9 +24,9 @@
 - Pro licenses verified strictly offline via WebCrypto `ECDSA P-256`.
 
 ## NeoC Software Ecosystem
-- **KeepDriveNeo v3.3.9:** https://keepdriveneo.cuongthethoi.com — Crash-safe Google Drive & Multi-Cloud transfer manager (Windows & macOS).
+- **KeepDriveNeo v3.3.10:** https://keepdriveneo.cuongthethoi.com — Crash-safe Google Drive & Multi-Cloud transfer manager (Windows & macOS).
 - **SweepNeo v1.2.3:** https://sweepneo.cuongthethoi.com — Safe Trash-first disk cleaner (Windows & macOS, Inno Setup 6).
-- **TickNeo v2.3.3:** https://tickneo.cuongthethoi.com — AI task bridge (`TickAI`) & daily task manager (`TickDaily`) synced across Windows, macOS & iPhone PWA.
+- **TickNeo v2.4.1:** https://tickneo.cuongthethoi.com — AI task bridge (`TickAI`) & daily task manager (`TickDaily`) synced across Windows, macOS & iPhone PWA.
 - **FrameNeo v2.1.0:** https://frameneo.cuongthethoi.com — Smart Google Photos digital frame (Android 5.0+ & iPhone/iPad PWA).
 - **Sổ Thuế HKD — TaxNeo v1.0.0:** https://sothue.cuongthethoi.com — 100% Offline PWA for Vietnam Household Business tax 2026–2027 & bank/e-commerce CSV reconciliation.
 - **Blog & Official Hub:** https://www.cuongthethoi.com · https://bio.cuongthethoi.com
